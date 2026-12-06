@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Akiff Manji 👋
 
-<!--
-**amanji/amanji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer based in Vancouver, BC, where I work through
+[Petri Dish Development](https://petridish.dev).
 
-Here are some ideas to get you started:
+## Domain expertise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build open-source digital identity software, from mobile wallets that people
+use to hold and share credentials to the services that issue and verify them.
+I develop wallets in TypeScript and React Native and work with standards such
+as W3C Verifiable Credentials and ISO 18013-5 for mobile driver's licenses.
+
+In British Columbia's public sector, I've worked on credential services for
+multiple organizations and registry APIs that let people look up and verify
+business information. I also develop ACA-Py plugins for exchanging messages
+with DIDComm and maintain developer tools for open-source contributors.
+
+## 2021-2026 by the numbers
+
+- 316 publicly merged pull requests
+- 80 publicly opened issues
+- Work across TypeScript, JavaScript, Python, React Native, Docusaurus,
+  ACA-Py, and GitHub Actions
