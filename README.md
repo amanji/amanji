@@ -37,15 +37,18 @@ I've also developed ACA-Py plugins for exchanging messages with DIDComm and main
 
 ### Alberta Digital Wallet (2024–2026)
 
-- Built mobile wallet and verifier features in React Native/Expo, including
-  credential display, QR-based credential sharing, and sign-in, and helped
-  keep the app up to date through Expo SDK upgrades.
-- Developed TypeScript features for displaying credentials across mobile and
-  web apps.
-- Contributed .NET APIs for credential verification, attestation, and account
-  management.
-- Contributed to credential verification and trust features, plus Android and
-  iOS release and end-to-end test automation.
+- Built React Native/Expo wallet and verifier features for selective-disclosure
+  credential presentation, biometric sign-in, and offline access. Developed
+  Swift and Kotlin native modules and drove successive Expo SDK major-version
+  upgrades.
+- Designed shared TypeScript libraries for consistent credential rendering
+  across the mobile wallet and web apps for holders, issuers, and administrators.
+- Built .NET APIs for credential verification, device attestation, and holder
+  account management.
+- Implemented SD-JWT selective disclosure, holder-binding proofs, and OpenID
+  Federation trust-chain verification in the project's credential library.
+- Automated Android and iOS builds and releases, and expanded end-to-end
+  mobile test coverage.
 
 ### BC Government digital trust projects (2021–2024)
 
